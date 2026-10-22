@@ -1,4 +1,6 @@
+.env
 .venv/
-_pycache_/
-*.pyc
+__pycache__/
+*.py[cod]
+*.log
 .idea/
